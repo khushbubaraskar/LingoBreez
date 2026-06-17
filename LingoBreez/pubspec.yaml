@@ -1,0 +1,56 @@
+name: lingobreeze
+description: "LingoBreeze – My Vocabulary. Save and review words you're learning."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Firebase
+  firebase_core: ^3.1.0
+  cloud_firestore: ^5.0.1
+
+  # Networking
+  http: ^1.2.1
+  dartz: ^0.10.1
+
+  # UI / Design
+  google_fonts: ^6.2.1
+  lottie: ^3.1.2
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+
+  # Utilities
+  equatable: ^2.0.5
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/lottie/
+
+  # Custom font family used for the display typeface (Sora).
+  # Drop the .ttf files into assets/fonts/ before building, or
+  # remove this block to fall back to Google Fonts at runtime.
+  # fonts:
+  #   - family: Sora
+  #     fonts:
+  #       - asset: assets/fonts/Sora-Regular.ttf
+  #       - asset: assets/fonts/Sora-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Sora-Bold.ttf
+  #         weight: 700
